@@ -292,12 +292,6 @@ Crop-specific agronomic profiles built into the system for accurate, differentia
 
 ---
 
-## 👨‍💻 Authors
-
-- **Krishna Rajput** — [@krishnarajputdev](https://github.com/krishnarajputdev)
-
----
-
 ## 📄 License
 
 This project is licensed under the MIT License.
